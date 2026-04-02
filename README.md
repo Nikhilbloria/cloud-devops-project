@@ -1,2 +1,2 @@
 # Cloud DevOps Project
-This project demonstrates basic Git and DevOps workflow.
+This project demonstrates basic Git operations and DevOps workflow.
